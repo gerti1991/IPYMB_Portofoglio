@@ -1,0 +1,9 @@
+# Ignore Kaggle API credentials and related files
+kaggle.json
+*.kaggle/*
+.kaggle/*
+# ...other common ignores...
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
